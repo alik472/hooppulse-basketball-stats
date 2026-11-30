@@ -108,23 +108,29 @@ fun HalfCourtCanvas(
                 style = strokeThin,
             )
 
-            // 3-Point corner straight lines + arc
+            // 3-Point corner straight lines + mathematically exact seamless arc
             val cLeft = w * CourtGeometry.CORNER_LEFT_X
             val cRight = w * CourtGeometry.CORNER_RIGHT_X
-            val cStraightY = h * CourtGeometry.CORNER_STRAIGHT_Y
-            drawLine(lineCol, Offset(cLeft, 0f), Offset(cLeft, cStraightY), strokeWidth = 2.6.dp.toPx())
-            drawLine(lineCol, Offset(cRight, 0f), Offset(cRight, cStraightY), strokeWidth = 2.6.dp.toPx())
-
             val rimCenter = Offset(w * CourtGeometry.RIM_X, h * CourtGeometry.RIM_Y)
-            val arcRadiusX = (cRight - cLeft) / 2f
-            val arcRadiusY = h * CourtGeometry.THREE_ARC_RADIUS
+            // Circular arc in pixel space matching CourtGeometry.THREE_ARC_RADIUS
+            val arcRadiusPx = h * CourtGeometry.THREE_ARC_RADIUS
+            val halfSpanX = ((cRight - cLeft) / 2f).coerceAtMost(arcRadiusPx * 0.96f)
+            val cosTheta = (halfSpanX / arcRadiusPx).coerceIn(0f, 1f)
+            val joinRad = kotlin.math.acos(cosTheta.toDouble())
+            val joinAngleDeg = Math.toDegrees(joinRad).toFloat()
+            val arcJoinY = rimCenter.y + (arcRadiusPx * kotlin.math.sin(joinRad)).toFloat()
+            val leftLineX = rimCenter.x - halfSpanX
+            val rightLineX = rimCenter.x + halfSpanX
+
+            drawLine(lineCol, Offset(leftLineX, 0f), Offset(leftLineX, arcJoinY), strokeWidth = 2.8.dp.toPx())
+            drawLine(lineCol, Offset(rightLineX, 0f), Offset(rightLineX, arcJoinY), strokeWidth = 2.8.dp.toPx())
             drawArc(
                 color = lineCol,
-                startAngle = 21f,
-                sweepAngle = 138f,
+                startAngle = joinAngleDeg,
+                sweepAngle = 180f - (joinAngleDeg * 2f),
                 useCenter = false,
-                topLeft = Offset(rimCenter.x - arcRadiusX, rimCenter.y - arcRadiusY),
-                size = Size(arcRadiusX * 2f, arcRadiusY * 2f),
+                topLeft = Offset(rimCenter.x - arcRadiusPx, rimCenter.y - arcRadiusPx),
+                size = Size(arcRadiusPx * 2f, arcRadiusPx * 2f),
                 style = strokeMed,
             )
 

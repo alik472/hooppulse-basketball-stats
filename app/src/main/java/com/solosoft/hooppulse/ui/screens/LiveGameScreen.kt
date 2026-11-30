@@ -27,7 +27,7 @@ import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.Undo
+import androidx.compose.material.icons.automirrored.filled.Undo
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -384,7 +384,7 @@ fun LiveGameScreen(
                 }
                 CourtsideButton(
                     label = stringResource(R.string.btn_undo),
-                    icon = Icons.Default.Undo,
+                    icon = Icons.AutoMirrored.Filled.Undo,
                     onClick = onUndo,
                     enabled = game.events.isNotEmpty(),
                     tone = ButtonTone.DANGER,
@@ -413,7 +413,7 @@ fun LiveGameScreen(
             )
         }
 
-        Spacer(Modifier.height(82.dp))
+        Spacer(Modifier.height(16.dp))
     }
 }
 

@@ -25,8 +25,8 @@ class HoopPulseUnitTests {
         assertEquals(ShotZone.MID_RANGE, CourtGeometry.classifyZone(0.25f, 0.30f))
         assertEquals(ShotZone.THREE_POINT, CourtGeometry.classifyZone(0.05f, 0.18f)) // left corner 3
         assertEquals(ShotZone.THREE_POINT, CourtGeometry.classifyZone(0.95f, 0.20f)) // right corner 3
-        assertEquals(ShotZone.THREE_POINT, CourtGeometry.classifyZone(0.50f, 0.65f)) // top of key 3
-        assertTrue(CourtGeometry.isThreePointer(0.50f, 0.65f))
+        assertEquals(ShotZone.THREE_POINT, CourtGeometry.classifyZone(0.50f, 0.72f)) // top of key 3
+        assertTrue(CourtGeometry.isThreePointer(0.50f, 0.72f))
         assertFalse(CourtGeometry.isThreePointer(0.50f, 0.20f))
     }
 

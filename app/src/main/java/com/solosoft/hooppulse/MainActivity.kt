@@ -79,56 +79,65 @@ class MainActivity : ComponentActivity() {
                         NavTabItem("teams", stringResource(R.string.nav_teams), Icons.Default.Groups),
                         NavTabItem("stats", stringResource(R.string.nav_stats), Icons.Default.Leaderboard),
                     )
-                    Box(
+                    androidx.compose.foundation.layout.Column(
                         modifier = Modifier
                             .fillMaxSize()
                             .background(CourtsideColors.Obsidian)
                             .statusBarsPadding()
                             .navigationBarsPadding(),
                     ) {
-                        when (selectedTab) {
-                            0 -> GamesScreen(
-                                teams = db.teams,
-                                games = db.games,
-                                isPro = isPro,
-                                onStartNewGame = { tid, opp, mins -> vm.startNewGame(tid, opp, mins) },
-                                onQuickTipOff = { vm.quickTipOff() },
-                                onLoadDemo = { vm.loadDemoGame() },
-                                onOpenGame = { vm.openGameDetail(it) },
-                                onResumeLive = { vm.resumeGame(it) },
-                                onShowPaywall = openPaywall,
-                            )
-                            1 -> LiveGameScreen(
-                                game = vm.activeGame(),
-                                selectedPlayerId = selectedPlayerId,
-                                clockRunning = clockRunning,
-                                onSelectPlayer = { vm.selectPlayer(it) },
-                                onLogStat = { vm.logStat(it) },
-                                onLogCourtShot = { x, y, m -> vm.logCourtShot(x, y, m) },
-                                onLogOppPoints = { vm.logOpponentPoints(it) },
-                                onUndo = { vm.undoLastPlay() },
-                                onToggleClock = { vm.toggleClock() },
-                                onAdvancePeriod = { vm.advancePeriod() },
-                                onOpenBoxScore = { vm.openGameDetail(it) },
-                                onFinishGame = { vm.finishActiveGame() },
-                                onQuickTipOff = { vm.quickTipOff() },
-                            )
-                            2 -> TeamsScreen(
-                                teams = db.teams,
-                                isPro = isPro,
-                                onAddTeam = { vm.addTeam(it) },
-                                onAddPlayer = { tid, n, num, pos -> vm.addPlayer(tid, n, num, pos) },
-                                onRemovePlayer = { tid, pid -> vm.removePlayer(tid, pid) },
-                                onShowPaywall = openPaywall,
-                            )
-                            else -> SeasonStatsScreen(games = db.games)
+                        Box(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .weight(1f),
+                        ) {
+                            when (selectedTab) {
+                                0 -> GamesScreen(
+                                    teams = db.teams,
+                                    games = db.games,
+                                    isPro = isPro,
+                                    onStartNewGame = { tid, opp, mins -> vm.startNewGame(tid, opp, mins) },
+                                    onQuickTipOff = { vm.quickTipOff() },
+                                    onLoadDemo = { vm.loadDemoGame() },
+                                    onOpenGame = { vm.openGameDetail(it) },
+                                    onResumeLive = { vm.resumeGame(it) },
+                                    onShowPaywall = openPaywall,
+                                )
+                                1 -> {
+                                    val liveGame = db.activeGameId?.let { id -> db.games.firstOrNull { it.id == id } }
+                                        ?: db.games.firstOrNull { !it.isFinished }
+                                    LiveGameScreen(
+                                        game = liveGame,
+                                        selectedPlayerId = selectedPlayerId,
+                                        clockRunning = clockRunning,
+                                        onSelectPlayer = { vm.selectPlayer(it) },
+                                        onLogStat = { vm.logStat(it) },
+                                        onLogCourtShot = { x, y, m -> vm.logCourtShot(x, y, m) },
+                                        onLogOppPoints = { vm.logOpponentPoints(it) },
+                                        onUndo = { vm.undoLastPlay() },
+                                        onToggleClock = { vm.toggleClock() },
+                                        onAdvancePeriod = { vm.advancePeriod() },
+                                        onOpenBoxScore = { vm.openGameDetail(it) },
+                                        onFinishGame = { vm.finishActiveGame() },
+                                        onQuickTipOff = { vm.quickTipOff() },
+                                    )
+                                }
+                                2 -> TeamsScreen(
+                                    teams = db.teams,
+                                    isPro = isPro,
+                                    onAddTeam = { vm.addTeam(it) },
+                                    onAddPlayer = { tid, n, num, pos -> vm.addPlayer(tid, n, num, pos) },
+                                    onRemovePlayer = { tid, pid -> vm.removePlayer(tid, pid) },
+                                    onShowPaywall = openPaywall,
+                                )
+                                else -> SeasonStatsScreen(games = db.games)
+                            }
                         }
 
                         CourtsideNavBar(
                             tabs = tabs,
                             selectedIndex = selectedTab,
                             onSelect = { vm.selectTab(it) },
-                            modifier = Modifier.align(Alignment.BottomCenter),
                         )
                     }
                 }

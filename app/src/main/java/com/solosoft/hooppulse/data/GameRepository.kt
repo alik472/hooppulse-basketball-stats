@@ -110,7 +110,7 @@ class GameRepository(private val dbFile: File) {
             stat(1, 352, 4, StatType.OREB)
             shot(1, 350, 4, 0.52f, 0.17f, true)
             opp(1, 310, 3)
-            shot(1, 270, 0, 0.22f, 0.56f, true) // wing 3
+            shot(1, 270, 0, 0.16f, 0.60f, true) // wing 3
             stat(1, 240, 2, StatType.STL)
             shot(1, 232, 2, 0.46f, 0.19f, true)
             opp(1, 180, 6)
@@ -119,7 +119,7 @@ class GameRepository(private val dbFile: File) {
             opp(1, 60, 4)
 
             // Q2
-            shot(2, 450, 0, 0.50f, 0.62f, true) // top 3
+            shot(2, 450, 0, 0.50f, 0.73f, true) // top 3
             stat(2, 420, 4, StatType.BLK)
             stat(2, 418, 4, StatType.DREB)
             shot(2, 385, 2, 0.30f, 0.35f, true) // mid-range
@@ -137,7 +137,7 @@ class GameRepository(private val dbFile: File) {
             // Q3
             shot(3, 440, 2, 0.51f, 0.20f, true)
             stat(3, 439, 1, StatType.AST)
-            shot(3, 400, 1, 0.18f, 0.50f, true) // wing 3
+            shot(3, 400, 1, 0.14f, 0.54f, true) // wing 3
             stat(3, 360, 4, StatType.DREB)
             opp(3, 330, 9)
             shot(3, 290, 4, 0.44f, 0.25f, true)
@@ -150,11 +150,11 @@ class GameRepository(private val dbFile: File) {
             stat(3, 40, 4, StatType.PF)
 
             // Q4 crunch time
-            shot(4, 430, 0, 0.78f, 0.53f, true) // wing 3
+            shot(4, 430, 0, 0.85f, 0.58f, true) // wing 3
             stat(4, 400, 3, StatType.STL)
             shot(4, 388, 2, 0.52f, 0.19f, true)
             opp(4, 340, 8)
-            shot(4, 295, 1, 0.50f, 0.63f, true) // top 3
+            shot(4, 295, 1, 0.50f, 0.74f, true) // top 3
             stat(4, 294, 0, StatType.AST)
             shot(4, 240, 3, 0.58f, 0.28f, false)
             stat(4, 238, 4, StatType.OREB)

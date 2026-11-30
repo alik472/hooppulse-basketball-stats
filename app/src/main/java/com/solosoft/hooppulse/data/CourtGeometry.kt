@@ -13,14 +13,14 @@ object CourtGeometry {
     const val RIM_Y = 0.135f
     const val ASPECT_RATIO = 1.12f // width / height of half-court visual
 
-    const val PAINT_LEFT = 0.34f
-    const val PAINT_RIGHT = 0.66f
-    const val PAINT_BOTTOM = 0.43f
+    const val PAINT_LEFT = 0.35f
+    const val PAINT_RIGHT = 0.65f
+    const val PAINT_BOTTOM = 0.37f
 
     const val CORNER_LEFT_X = 0.085f
     const val CORNER_RIGHT_X = 0.915f
-    const val CORNER_STRAIGHT_Y = 0.29f
-    const val THREE_ARC_RADIUS = 0.435f
+    const val CORNER_STRAIGHT_Y = 0.28f
+    const val THREE_ARC_RADIUS = 0.54f
 
     fun classifyZone(x: Float, y: Float): ShotZone {
         val cx = x.coerceIn(0f, 1f)
