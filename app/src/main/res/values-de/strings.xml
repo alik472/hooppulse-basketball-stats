@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HoopPulse</string>
+    <string name="nav_games">Spiele</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_teams">Teams</string>
+    <string name="nav_stats">Saison</string>
+
+    <string name="header_courtside">BASKETBALL-TRACKER</string>
+    <string name="btn_new_game">Neues Spiel</string>
+    <string name="btn_quick_game">Schnellstart</string>
+    <string name="btn_load_demo">Demo laden</string>
+    <string name="btn_resume_live">Live fortsetzen</string>
+    <string name="btn_box_score">Boxscore</string>
+    <string name="btn_shot_chart">Wurfkarte</string>
+    <string name="btn_play_by_play">Verlauf</string>
+    <string name="btn_undo">Rückgängig</string>
+    <string name="btn_end_game">Beenden</string>
+    <string name="btn_add_team">Neues Team</string>
+    <string name="btn_add_player">Spieler hinzufügen</string>
+    <string name="btn_save">Speichern</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="btn_delete">Löschen</string>
+    <string name="btn_share_card">Teilen (PNG)</string>
+    <string name="btn_export_pdf">PDF-Bericht</string>
+    <string name="btn_export_csv">CSV-Export</string>
+    <string name="btn_pro_badge">PRO</string>
+    <string name="btn_unlock_pro">Pro freischalten</string>
+
+    <string name="mode_stat_pad">STAT-PAD</string>
+    <string name="mode_court_tap">WURFFELD</string>
+    <string name="tap_court_hint">Tippe auf das Spielfeld, um einen 2er oder 3er zu erfassen</string>
+    <string name="shot_made">TREFFER</string>
+    <string name="shot_missed">FEHLWURF</string>
+    <string name="opp_score_label">GEGNER</string>
+    <string name="team_fouls">FOULS</string>
+    <string name="bonus_badge">BONUS</string>
+    <string name="live_badge">LIVE</string>
+    <string name="final_badge">ENDE</string>
+    <string name="all_players">Alle Spieler</string>
+    <string name="paint_zone">Zone</string>
+    <string name="mid_zone">Mitteldist.</string>
+    <string name="three_zone">Dreier</string>
+    <string name="empty_games_title">Bereit für den Tip-Off</string>
+    <string name="empty_games_sub">Erfasse Live-Boxscores, interaktive Wurfkarten und teile Spielgrafiken — 100% offline.</string>
+    <string name="empty_live_title">Kein aktives Spiel</string>
+    <string name="empty_live_sub">Starte ein neues Spiel mit deinem Kader oder ein Schnellspiel mit einem Tipp.</string>
+    <string name="empty_stats_title">Saison-Bestwerte</string>
+    <string name="empty_stats_sub">Erfasse dein erstes Spiel für Durchschnitte, Wurfquoten und Effizienz.</string>
+
+    <string name="dialog_new_game_title">Neues Spiel starten</string>
+    <string name="label_select_team">Dein Team</string>
+    <string name="label_opponent">Gegnername</string>
+    <string name="label_quarter_mins">Viertellänge</string>
+    <string name="dialog_add_team_title">Team erstellen</string>
+    <string name="label_team_name">Teamname</string>
+    <string name="dialog_add_player_title">Spieler hinzufügen</string>
+    <string name="label_player_name">Spielername</string>
+    <string name="label_jersey">Trikot #</string>
+    <string name="label_position">Position</string>
+
+    <string name="paywall_tag">HOOPPULSE PRO</string>
+    <string name="paywall_title">Pro-Tools am Spielfeldrand</string>
+    <string name="paywall_sub">Für Trainer, Teams und Basketball-Eltern. Werbefrei, 100% offline, sofort teilbar.</string>
+    <string name="paywall_feat_1">Unbegrenzte Teams, Saisons und gespeicherte Spiele</string>
+    <string name="paywall_feat_2">Interaktive Wurfkarten &amp; Zonen-Quoten</string>
+    <string name="paywall_feat_3">TV-Boxscore-Grafik (PNG) für Team-Chats</string>
+    <string name="paywall_feat_4">Druckbare PDF-Berichte &amp; CSV-Export für Trainer</string>
+    <string name="paywall_restore">Käufe wiederherstellen</string>
+    <string name="paywall_privacy">Datenschutz</string>
+    <string name="free_limit_games">Gratis umfasst 3 Spiele. Pro für unbegrenzte Saisons.</string>
+    <string name="free_limit_teams">Gratis umfasst 1 Team. Pro für unbegrenzte Teams.</string>
+    <string name="pro_active_banner">HoopPulse Pro aktiv</string>
+    <string name="select_player_first">Wähle oben zuerst einen Spieler</string>
+    <string name="no_plays_yet">Tippe eine Aktion an, um den ersten Spielzug zu erfassen</string>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HoopPulse</string>
+    <string name="nav_games">Partidos</string>
+    <string name="nav_live">En Vivo</string>
+    <string name="nav_teams">Equipos</string>
+    <string name="nav_stats">Líderes</string>
+
+    <string name="header_courtside">ESTADÍSTICAS EN PISTA</string>
+    <string name="btn_new_game">Nuevo Partido</string>
+    <string name="btn_quick_game">Inicio Rápido</string>
+    <string name="btn_load_demo">Cargar Demo</string>
+    <string name="btn_resume_live">Seguir En Vivo</string>
+    <string name="btn_box_score">Planilla</string>
+    <string name="btn_shot_chart">Mapa de Tiros</string>
+    <string name="btn_play_by_play">Jugada a Jugada</string>
+    <string name="btn_undo">Deshacer</string>
+    <string name="btn_end_game">Finalizar</string>
+    <string name="btn_add_team">Nuevo Equipo</string>
+    <string name="btn_add_player">Añadir Jugador</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="btn_share_card">Tarjeta PNG</string>
+    <string name="btn_export_pdf">Informe PDF</string>
+    <string name="btn_export_csv">Exportar CSV</string>
+    <string name="btn_pro_badge">PRO</string>
+    <string name="btn_unlock_pro">Desbloquear Pro</string>
+
+    <string name="mode_stat_pad">PANEL RÁPIDO</string>
+    <string name="mode_court_tap">CANCHA DE TIROS</string>
+    <string name="tap_court_hint">Toca cualquier zona de la cancha para registrar un tiro de 2 o 3 pts</string>
+    <string name="shot_made">ANOTADO</string>
+    <string name="shot_missed">FALLADO</string>
+    <string name="opp_score_label">RIVAL</string>
+    <string name="team_fouls">FALTAS</string>
+    <string name="bonus_badge">BONUS</string>
+    <string name="live_badge">EN VIVO</string>
+    <string name="final_badge">FINAL</string>
+    <string name="all_players">Todo el Equipo</string>
+    <string name="paint_zone">Pintura</string>
+    <string name="mid_zone">Media Dist.</string>
+    <string name="three_zone">Triples</string>
+    <string name="empty_games_title">Listo para el Salto</string>
+    <string name="empty_games_sub">Registra planillas en vivo, mapas de tiros y comparte tarjetas de partido — 100% sin conexión.</string>
+    <string name="empty_live_title">Sin Partido Activo</string>
+    <string name="empty_live_sub">Inicia un partido con tu plantilla o lanza un partido rápido en un toque.</string>
+    <string name="empty_stats_title">Líderes de Temporada</string>
+    <string name="empty_stats_sub">Registra tu primer partido para ver promedios, porcentajes y eficiencia.</string>
+
+    <string name="dialog_new_game_title">Iniciar Nuevo Partido</string>
+    <string name="label_select_team">Tu Equipo</string>
+    <string name="label_opponent">Nombre del Rival</string>
+    <string name="label_quarter_mins">Duración del Cuarto</string>
+    <string name="dialog_add_team_title">Crear Equipo</string>
+    <string name="label_team_name">Nombre del Equipo</string>
+    <string name="dialog_add_player_title">Añadir Jugador</string>
+    <string name="label_player_name">Nombre</string>
+    <string name="label_jersey">Dorsal #</string>
+    <string name="label_position">Posición</string>
+
+    <string name="paywall_tag">HOOPPULSE PRO</string>
+    <string name="paywall_title">Herramientas Pro de Cancha</string>
+    <string name="paywall_sub">Para entrenadores, equipos y familias. Sin anuncios, 100% offline y exportación instantánea.</string>
+    <string name="paywall_feat_1">Equipos, temporadas y partidos ilimitados</string>
+    <string name="paywall_feat_2">Mapa de tiros interactivo y eficiencia por zonas</string>
+    <string name="paywall_feat_3">Tarjetas PNG estilo TV listas para WhatsApp</string>
+    <string name="paywall_feat_4">Informes PDF imprimibles y hojas CSV para técnicos</string>
+    <string name="paywall_restore">Restaurar compras</string>
+    <string name="paywall_privacy">Política de privacidad</string>
+    <string name="free_limit_games">Gratis incluye 3 partidos. Activa Pro para temporadas ilimitadas.</string>
+    <string name="free_limit_teams">Gratis incluye 1 equipo. Activa Pro para equipos ilimitados.</string>
+    <string name="pro_active_banner">HoopPulse Pro Activo</string>
+    <string name="select_player_first">Selecciona un jugador arriba primero</string>
+    <string name="no_plays_yet">Toca cualquier botón para registrar la primera jugada</string>
+</resources>

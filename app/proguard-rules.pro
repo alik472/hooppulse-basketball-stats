@@ -1,0 +1,3 @@
+-keep class com.revenuecat.purchases.** { *; }
+-dontwarn com.revenuecat.purchases.**
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod

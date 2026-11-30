@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HoopPulse</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_teams">Teams</string>
+    <string name="nav_stats">Leaders</string>
+
+    <string name="header_courtside">COURTSIDE TRACKER</string>
+    <string name="btn_new_game">New Game</string>
+    <string name="btn_quick_game">Quick Tip-Off</string>
+    <string name="btn_load_demo">Load Demo Game</string>
+    <string name="btn_resume_live">Resume Live</string>
+    <string name="btn_box_score">Box Score</string>
+    <string name="btn_shot_chart">Shot Chart</string>
+    <string name="btn_play_by_play">Play-by-Play</string>
+    <string name="btn_undo">Undo</string>
+    <string name="btn_end_game">Finish</string>
+    <string name="btn_add_team">Add Team</string>
+    <string name="btn_add_player">Add Player</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_share_card">Share Card</string>
+    <string name="btn_export_pdf">PDF Report</string>
+    <string name="btn_export_csv">CSV Export</string>
+    <string name="btn_pro_badge">PRO</string>
+    <string name="btn_unlock_pro">Unlock Pro</string>
+
+    <string name="mode_stat_pad">STAT PAD</string>
+    <string name="mode_court_tap">SHOT COURT</string>
+    <string name="tap_court_hint">Tap anywhere on the court to log a 2PT or 3PT shot</string>
+    <string name="shot_made">MADE</string>
+    <string name="shot_missed">MISSED</string>
+    <string name="opp_score_label">OPP</string>
+    <string name="team_fouls">FOULS</string>
+    <string name="bonus_badge">BONUS</string>
+    <string name="live_badge">LIVE</string>
+    <string name="final_badge">FINAL</string>
+    <string name="all_players">All Players</string>
+    <string name="paint_zone">Paint</string>
+    <string name="mid_zone">Mid-Range</string>
+    <string name="three_zone">3-Point</string>
+    <string name="empty_games_title">Ready for Tip-Off</string>
+    <string name="empty_games_sub">Track live box scores, interactive shot charts, and share broadcast cards — 100% offline.</string>
+    <string name="empty_live_title">No Active Game</string>
+    <string name="empty_live_sub">Start a new game from your roster or launch a quick scrimmage in one tap.</string>
+    <string name="empty_stats_title">Season Leaders</string>
+    <string name="empty_stats_sub">Log your first game to unlock player averages, shooting splits, and efficiency leaders.</string>
+
+    <string name="dialog_new_game_title">Start New Game</string>
+    <string name="label_select_team">Your Team</string>
+    <string name="label_opponent">Opponent Name</string>
+    <string name="label_quarter_mins">Quarter Length</string>
+    <string name="dialog_add_team_title">Create Team</string>
+    <string name="label_team_name">Team Name</string>
+    <string name="dialog_add_player_title">Add Player</string>
+    <string name="label_player_name">Player Name</string>
+    <string name="label_jersey">Jersey #</string>
+    <string name="label_position">Position</string>
+
+    <string name="paywall_tag">HOOPPULSE PRO</string>
+    <string name="paywall_title">Pro Courtside Tools</string>
+    <string name="paywall_sub">Built for coaches, teams, and basketball parents. Zero ads, 100% offline, instant sharing.</string>
+    <string name="paywall_feat_1">Unlimited teams, seasons, and saved games</string>
+    <string name="paywall_feat_2">Interactive shot charts &amp; zone efficiency heatmaps</string>
+    <string name="paywall_feat_3">1-tap broadcast Box-Score PNG cards for team chats</string>
+    <string name="paywall_feat_4">Coach-ready printable PDF reports &amp; CSV spreadsheets</string>
+    <string name="paywall_restore">Restore purchases</string>
+    <string name="paywall_privacy">Privacy policy</string>
+    <string name="free_limit_games">Free includes 3 saved games. Unlock Pro for unlimited seasons.</string>
+    <string name="free_limit_teams">Free includes 1 team. Unlock Pro for unlimited teams.</string>
+    <string name="pro_active_banner">HoopPulse Pro Active</string>
+    <string name="select_player_first">Select a player above first</string>
+    <string name="no_plays_yet">Tap any stat button to log the opening play</string>
+</resources>
